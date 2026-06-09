@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Forma Studio</title>
+  
+  <link rel="stylesheet" href="all.css" />
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">Forma<span></span>Studio</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html" class="active nav-cta">Contact</a></li>
+      </ul>
+      <button class="nav-burger" id="nav-burger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+  <div class="mobile-nav" id="mobile-nav">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="contact.html" class="active">Contact</a>
+  </div>
+
+  <main class="page-content">
+
+    <section class="contact-hero">
+      <div class="container">
+        <div class="contact-hero-inner">
+          <div class="contact-hero-text">
+            <p class="section-label">Get in Touch</p>
+            <h1 class="contact-title">Tell us<br><em>about your</em><br>project.</h1>
+            <p class="contact-sub">We respond to every enquiry within one working day. If you have drawings or a brief ready, attach them — it helps us give you a more useful first response.</p>
+            <div class="contact-details">
+              <div class="contact-detail-item">
+                <span class="detail-label">Email</span>
+                <a href="mailto:hello@formastudio.in" class="detail-value">hello@formastudio.in</a>
+              </div>
+              <div class="contact-detail-item">
+                <span class="detail-label">Phone</span>
+                <a href="tel:+919876543210" class="detail-value">+91 98765 43210</a>
+              </div>
+              <div class="contact-detail-item">
+                <span class="detail-label">Studio</span>
+                <span class="detail-value">12 Alkapuri, Vadodara 390007, Gujarat</span>
+              </div>
+              <div class="contact-detail-item">
+                <span class="detail-label">Hours</span>
+                <span class="detail-value">Mon–Fri, 9 am – 6 pm IST</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-wrap reveal">
+            <div class="form-header">
+              <p class="form-title">Send a message</p>
+              <p class="form-sub">We'll get back to you within 24 hours.</p>
+            </div>
+            <form class="contact-form" id="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="name">Your name</label>
+                  <input type="text" id="name" name="name" placeholder="Priya Sharma" autocomplete="name" required />
+                  <span class="field-error" id="name-error"></span>
+                </div>
+                <div class="form-group">
+                  <label for="email">Email address</label>
+                  <input type="email" id="email" name="email" placeholder="priya@email.com" autocomplete="email" required />
+                  <span class="field-error" id="email-error"></span>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="project-type">Project type</label>
+                <select id="project-type" name="project-type">
+                  <option value="" disabled selected>Select a service</option>
+                  <option value="architecture">Architecture</option>
+                  <option value="interiors">Interior Design</option>
+                  <option value="urban">Urban Design</option>
+                  <option value="renovation">Renovation</option>
+                  <option value="other">Other / Not sure yet</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="budget">Approximate budget</label>
+                <select id="budget" name="budget">
+                  <option value="" disabled selected>Select a range</option>
+                  <option value="under-50">Under ₹50 lakh</option>
+                  <option value="50-200">₹50 lakh – ₹2 crore</option>
+                  <option value="200-1cr">₹2 crore – ₹10 crore</option>
+                  <option value="over-1cr">Above ₹10 crore</option>
+                  <option value="tbd">Not decided yet</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="message">Tell us about the project</label>
+                <textarea id="message" name="message" rows="5" placeholder="Describe the site, the brief, and what you're hoping to achieve..." required></textarea>
+                <span class="field-error" id="message-error"></span>
+              </div>
+              <button type="submit" class="btn btn-primary form-submit" id="submit-btn">
+                Send message
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12"/>
+                  <polyline points="12 5 19 12 12 19"/>
+                </svg>
+              </button>
+              <div class="form-success hidden" id="form-success">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                Message sent! We'll be in touch within 24 hours.
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="offices-section">
+      <div class="container">
+        <p class="section-label reveal">Our Locations</p>
+        <div class="offices-grid">
+          <div class="office-card reveal">
+            <div class="office-map">
+              <svg viewBox="0 0 400 220" xmlns="http://www.w3.org/2000/svg">
+                <rect width="400" height="220" fill="#e8e4dc"/>
+                <rect x="20" y="20" width="360" height="180" fill="#f0eeea"/>
+                <line x1="0" y1="80" x2="400" y2="80" stroke="#d4d0c8" stroke-width="1"/>
+                <line x1="0" y1="140" x2="400" y2="140" stroke="#d4d0c8" stroke-width="1"/>
+                <line x1="100" y1="0" x2="100" y2="220" stroke="#d4d0c8" stroke-width="1"/>
+                <line x1="200" y1="0" x2="200" y2="220" stroke="#d4d0c8" stroke-width="1"/>
+                <line x1="300" y1="0" x2="300" y2="220" stroke="#d4d0c8" stroke-width="1"/>
+                <circle cx="160" cy="110" r="8" fill="#1b4fff"/>
+                <circle cx="160" cy="110" r="16" fill="#1b4fff" opacity="0.15"/>
+                <text x="180" y="108" font-family="monospace" font-size="10" fill="#1a1916">Vadodara</text>
+                <text x="180" y="122" font-family="monospace" font-size="8" fill="#999690">Main Studio</text>
+              </svg>
+            </div>
+            <div class="office-info">
+              <h3 class="office-city">Vadodara</h3>
+              <p class="office-type">Main Studio</p>
+              <address>12 Alkapuri Society<br>Vadodara 390007, Gujarat</address>
+              <a href="tel:+919876543210" class="office-phone">+91 98765 43210</a>
+            </div>
+          </div>
+          <div class="office-card reveal reveal-d1">
+            <div class="office-map">
+              <svg viewBox="0 0 400 220" xmlns="http://www.w3.org/2000/svg">
+                <rect width="400" height="220" fill="#e0dbd2"/>
+                <rect x="20" y="20" width="360" height="180" fill="#eae6de"/>
+                <line x1="0" y1="80" x2="400" y2="80" stroke="#ccc8c0" stroke-width="1"/>
+                <line x1="0" y1="140" x2="400" y2="140" stroke="#ccc8c0" stroke-width="1"/>
+                <line x1="100" y1="0" x2="100" y2="220" stroke="#ccc8c0" stroke-width="1"/>
+                <line x1="200" y1="0" x2="200" y2="220" stroke="#ccc8c0" stroke-width="1"/>
+                <line x1="300" y1="0" x2="300" y2="220" stroke="#ccc8c0" stroke-width="1"/>
+                <circle cx="240" cy="110" r="8" fill="#1b4fff"/>
+                <circle cx="240" cy="110" r="16" fill="#1b4fff" opacity="0.15"/>
+                <text x="260" y="108" font-family="monospace" font-size="10" fill="#1a1916">Ahmedabad</text>
+                <text x="260" y="122" font-family="monospace" font-size="8" fill="#999690">Branch Office</text>
+              </svg>
+            </div>
+            <div class="office-info">
+              <h3 class="office-city">Ahmedabad</h3>
+              <p class="office-type">Branch Office</p>
+              <address>7B Commerce House<br>CG Road, Ahmedabad 380006</address>
+              <a href="tel:+917923456789" class="office-phone">+91 79 2345 6789</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo">Forma<span></span>Studio</div>
+          <p>Architecture and design practice based in Vadodara, Gujarat. Building with intention since 2009.</p>
+        </div>
+        <div class="footer-col">
+          <h5>Pages</h5>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Services</h5>
+          <ul>
+            <li><a href="services.html">Architecture</a></li>
+            <li><a href="services.html">Interiors</a></li>
+            <li><a href="services.html">Urban Design</a></li>
+            <li><a href="services.html">Renovation</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Contact</h5>
+          <ul>
+            <li><a href="contact.html">hello@formastudio.in</a></li>
+            <li><a href="contact.html">+91 98765 43210</a></li>
+            <li><a href="contact.html">Vadodara, Gujarat</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2026 Forma Studio. All rights reserved.</p>
+        <div class="footer-socials">
+          <a href="#">IG</a>
+          <a href="#">LI</a>
+          <a href="#">BE</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="nav.js"></script>
+  <script src="contact.js"></script>
+</body>
+</html>
