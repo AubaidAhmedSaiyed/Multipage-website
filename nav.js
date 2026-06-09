@@ -14,7 +14,7 @@ function initNav() {
     });
   });
 }
-
+let
 function initReveal() {
   const els = document.querySelectorAll('.reveal');
   const obs = new IntersectionObserver((entries) => {
