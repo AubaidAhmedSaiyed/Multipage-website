@@ -1,5 +1,6 @@
 # Web Development Projects — Full Documentation
 
+VIDEO : https://youtu.be/8VcmD_LpzNU
 ## Task 7 — Multi-Page Website (Forma Studio)
 
 ### Objective
